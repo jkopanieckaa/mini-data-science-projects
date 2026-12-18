@@ -29,19 +29,5 @@ An introductory data analysis and machine learning project using synthetic stude
 
 **Explore:** [Python analysis and model](./student-performance-analyzer/student_analyzer.py) · [Practice notebook](./Student%20Performance%20Analyzer/learning_module.ipynb)
 
-
-### 🚲 [Bike Sharing Demand Analysis](./bike-sharing-demand-analysis/)
-
-**Python · Pandas · NumPy · Matplotlib · Plotly · Streamlit**
-
-Explores daily bike-sharing demand in 2011–2012 using the [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset).
-
-- Investigates rental patterns over time, seasonal differences, and weather conditions.
-- Compares average daily rentals between 2011 and 2012.
-- Includes a Streamlit dashboard with year, month, and weather filters, summary metrics, and interactive charts.
-
-**Explore:** [Dashboard source](./bike-sharing-demand-analysis/app.py) · [EDA notebook](./bike-sharing-demand-analysis/data_exploration.ipynb) · [Project README](./bike-sharing-demand-analysis/README.md)
-
-
 *This repository is a learning portfolio. I plan to keep expanding it as I explore more data analysis and machine learning projects.*
 
